@@ -1,0 +1,29 @@
+[
+    {
+        "email": "khangnguyen1400@gmail.com",
+        "name": "Khang Nguyen", 
+        "order_no": 1,
+        "problem": "thieu day sac",
+        "amount": "27000000",
+        "product": "iPhone 17",
+        "name_of_company": "Apple Store"
+    },
+    {
+        "email": "lehoangkhanhlinhlop44@gmail.com",
+        "name": "Khanh Linh", 
+        "order_no": 2,
+        "problem": "mop hop",
+        "amount": "500000",
+        "product": "AirPods Pro",
+        "name_of_company": "Apple Store"
+    },
+    {
+        "email": "khangnguyen1400@gmail.com",
+        "name": "Tran Uy", 
+        "order_no": 3,
+        "problem": "gay chan cuc sac",
+        "amount": "100000",
+        "product": "Cáp sạc",
+        "name_of_company": "Apple Store"
+    }
+]

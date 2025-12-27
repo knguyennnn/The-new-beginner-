@@ -1,0 +1,30 @@
+[
+{
+  "email": "khangnguyen1400@gmail.com",
+  "date": "13/12/2025",
+  "category": "Kinh Doanh",
+  "year": 2025 ,
+  "top_news": {
+    "title": "Miền Bắc rét cả tuần tới",
+    "summary": "Chịu tác động của các đợt không khí lạnh tăng cường, miền Bắc sẽ duy trì tình trạng rét trong cả tuần tới, nhiệt độ đồng bằng thấp nhất 17 độ C.",
+    "top_link": "https://vnexpress.net/mien-bac-ret-ca-tuan-toi-4993669.html"
+  },
+  "news_list": [
+    {
+      "title": "SEA Games ngày 13/12: Karate liên tiếp giành 3 HC vàng",
+      "summary": "Hoàng Thị Mỹ Tâm, Nguyễn Thanh Trường rồi Đinh Thị Hương lần lượt giành HC vàng sau khi thắng các trận chung kết kumite -61kg Nữ, -84kg Nam và -68kg Nữ.",
+      "link": "https://vnexpress.net/"
+    },
+    {
+      "title": "Diện mạo hiện đại của nhà ga T2 Nội Bài sau mở rộng",
+      "summary": "Sau mở rộng với mức đầu tư gần 5.000 tỷ đồng, nhà ga T2 Nội Bài được lắp hệ thống soi chiếu hiện đại, bố trí quầy ký gửi hành lý tự động, giúp hành khách rút ngắn thời gian làm thủ tục.",
+      "link": "https://vnexpress.net/dien-mao-hien-dai-cua-nha-ga-t2-noi-bai-sau-mo-rong-4992780.html"
+    },
+    {
+      "title": "Thiết kế hai cầu đi bộ tạo điểm nhấn mới bên sông Sài Gòn",
+      "summary": "Hai cầu đi bộ nối phố Nguyễn Huệ và Thái Văn Lung sang bến Bạch Đằng được thiết kế hiện đại, thẩm mỹ, kỳ vọng góp phần làm đẹp không gian đô thị ven sông Sài Gòn.",
+      "link": "https://vnexpress.net/thiet-ke-hai-cau-di-bo-tao-diem-nhan-moi-ben-song-sai-gon-4993389.html"
+    }
+  ]
+}
+]

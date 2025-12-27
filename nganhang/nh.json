@@ -1,0 +1,17 @@
+[
+    {
+        "email": "khangnguyen1400@gmail.com",
+        "customer_name": "Khang Nguyên",
+        "account_number": "0362335501",
+        "transactions":[
+    {
+       "transaction_id": "TXN001",
+       "transaction_type": "Chuyển khoản",
+       "amount": "-2.500.000 VND",
+       "balance": "15.750.000 VND",
+       "transaction_time": "13/12/2025 14:32",
+       "description": "Chuyển tiền cho Khang Nguyên"
+        ]
+    }
+
+]
